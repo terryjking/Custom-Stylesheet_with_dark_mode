@@ -1,0 +1,81 @@
+/* A custom stylesheet for a browser */
+/* That enables dark and light mode, on some websites, based on the OS system setting */
+/* Works on browsers that enable custom stylesheets such as Apple Safari(macOS) and Gnome Web (Epiphany) 
+
+/* Light mode */
+@media (prefers-color-scheme: light) {
+
+    body {
+        background-color: white;
+        color: black;
+
+    }
+
+    a { 
+        color: darkslategray;
+        text-decoration: none;
+
+    }
+
+    a:active {
+
+        font-style: oblique;
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: darkslategray;
+        font-weight: bold;
+    }
+
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: rgb(46, 46, 46);
+        color: white;
+
+    }
+
+    a { 
+        color: whitesmoke;
+        text-decoration: none;
+    }
+ 
+    a:active {
+        text-decoration: none;
+        font-style: oblique;
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: darkgray;
+        font-weight: bold;
+    }
+
+}
+
+p {
+    font-size: 1.25rem;
+    font-family: serif;
+}
+
+h1 {
+    font-size: 1rem;
+}
+
+h2{ 
+    font-size:1.75rem;
+}
+
+h3 {
+
+    font-size: 1.5rem;
+}
+
+
+a, h1, h2, h3, h4, {
+    font-family: sans-serif;
+    padding: 10px, 50px, 20px;
+}
